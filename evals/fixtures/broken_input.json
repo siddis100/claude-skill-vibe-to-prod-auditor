@@ -1,0 +1,1 @@
+{"findings": [ {"file": "x.py", "line": 1, "pattern": "BROKEN", "severity": "HIGH",
