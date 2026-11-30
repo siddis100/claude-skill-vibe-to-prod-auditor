@@ -24,9 +24,13 @@ python scripts/generate_reports.py --input merged.json --output-dir ./report
 
 A dark-mode `report.html`, a JSON report and suggested patches are produced locally.
 
+## Free standalone skill
+
+Try it first ($0+, pay what you want): [https://ko-fi.com/s/737406508d](https://ko-fi.com/s/737406508d)
+
 ## Full Local Toolkit
 
-Want the other six local dev skills (GEO Auditor, LLM Token Optimizer, MCP Forge Bench, Compliance Mapper, Stripe Revenue Forensics, UI Drift Enforcer)? See the [Claude Code Pro Bundle](https://ko-fi.com/s/6edb76a734).
+Want the other six local dev skills (GEO Auditor, LLM Token Optimizer, MCP Forge Bench, Compliance Mapper, Stripe Revenue Forensics, UI Drift Enforcer)? Get the [https://ko-fi.com/s/6edb76a734](https://ko-fi.com/s/6edb76a734).
 
 ## License
 
